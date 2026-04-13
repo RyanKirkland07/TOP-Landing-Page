@@ -1,0 +1,122 @@
+/* styles.css */
+
+body {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    max-height: 100vh;
+}
+
+.top {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(18, 4, 58);
+    color: white;
+    height: 320px;
+    justify-content: center;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+}
+
+.header > h1, .header > nav {
+    margin-left: 150px;
+    margin-right: 150px;
+}
+
+.header-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+}
+
+.info > h2 {
+    align-self: center;
+}
+
+.images-div {
+    display: flex;
+    justify-content: center;
+}
+
+.images {
+    display: flex;
+    flex-direction: column;
+}
+
+.images-placeholder {
+    height: 150px;
+    width: 200px;
+    justify-self: center;
+    align-self: center;
+    border: 2px solid blue;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+figcaption {
+    text-align: center;
+    width: 150px;
+}
+
+.quote {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: lightgray;
+}
+
+.quote p {
+    text-align: left;
+    width: 200px;
+}
+
+.sign-up {
+    display: flex;
+    justify-content: center;
+}
+
+.popup {
+    background-color: blue;
+    border: 0px none white;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    width: 50%;
+    justify-content: space-between;
+}
+
+#popup-left {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content: center;
+    align-items: left;
+    margin: 24px;
+}
+
+.popup button {
+    height: 50px;
+    width: 100px;
+    background-color: blue;
+    border: 1px solid white;
+    color: white;
+    margin: 24px;
+}
+
+footer{
+    background-color: rgb(18, 4, 58);
+    color: white;
+    text-align: center;
+}
+
